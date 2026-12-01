@@ -96,8 +96,7 @@ src/
 ├── lib/                   # Utilities
 │   ├── database.ts        # Database connection
 │   └── razorpay.ts        # Payment integration
-└── styles/                # Global styles
-    └── globals.css
+└── app/globals.css        # Global styles
 ```
 
 ## 🔧 Installation & Setup
